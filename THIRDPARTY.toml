@@ -19663,7 +19663,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "serde_json"
-package_version = "1.0.154"
+package_version = "1.0.157"
 repository = "https://github.com/serde-rs/json"
 license = "MIT OR Apache-2.0"
 
