@@ -18803,7 +18803,7 @@ DEALINGS IN THE SOFTWARE.
 
 [[third_party_libraries]]
 package_name = "serde"
-package_version = "1.0.229"
+package_version = "1.0.230"
 repository = "https://github.com/serde-rs/serde"
 license = "MIT OR Apache-2.0"
 
@@ -19018,7 +19018,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "serde_core"
-package_version = "1.0.229"
+package_version = "1.0.230"
 repository = "https://github.com/serde-rs/serde"
 license = "MIT OR Apache-2.0"
 
@@ -19233,7 +19233,7 @@ END OF TERMS AND CONDITIONS
 
 [[third_party_libraries]]
 package_name = "serde_derive"
-package_version = "1.0.229"
+package_version = "1.0.230"
 repository = "https://github.com/serde-rs/serde"
 license = "MIT OR Apache-2.0"
 
